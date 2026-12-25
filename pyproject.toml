@@ -1,0 +1,17 @@
+[project]
+name = "day1-hello-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=3.76.1",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+day1-hello-ai = "day1_hello_ai:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
