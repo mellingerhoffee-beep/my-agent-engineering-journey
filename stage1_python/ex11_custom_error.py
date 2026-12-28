@@ -21,4 +21,5 @@ def main():
             print(f"预算错误：{e}")
     except ValueError as e:
             print(f"数值违规：{e}")
-main()
+if __name__ =="__main__":
+     main()
