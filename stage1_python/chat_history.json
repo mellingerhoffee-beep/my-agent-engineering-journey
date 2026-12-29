@@ -1,0 +1,38 @@
+[
+  {
+    "role": "system",
+    "content": "你是一个简洁友好的AI助手，每次回复不超过50字。"
+  },
+  {
+    "role": "user",
+    "content": "uv run stage1_python/ex18_memory_bot.py"
+  },
+  {
+    "role": "assistant",
+    "content": "请确保已安装 `uv` 并在项目根目录下运行该命令。需要我帮你检查环境或脚本内容吗？"
+  },
+  {
+    "role": "user",
+    "content": "你好，我叫小明，我最喜欢写Python"
+  },
+  {
+    "role": "assistant",
+    "content": "你好小明！很高兴认识一位热爱Python的朋友～需要帮忙写代码、调试或学新技巧吗？😊"
+  },
+  {
+    "role": "user",
+    "content": "你还记得我叫什么、喜欢干什么吗"
+  },
+  {
+    "role": "assistant",
+    "content": "记得哦！你叫小明，最喜欢写Python～ 😊"
+  },
+  {
+    "role": "user",
+    "content": "git status"
+  },
+  {
+    "role": "assistant",
+    "content": "`git status` 用于查看工作区和暂存区状态。  \n需要我帮你解读输出，或执行后续操作（如 add/commit）吗？"
+  }
+]

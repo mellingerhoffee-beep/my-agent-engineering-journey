@@ -1,0 +1,4 @@
+model,input_tokens,output_tokens
+qwen-plus,1200,300
+qwen-plus,3500,800
+qwen-turbo,800,200
