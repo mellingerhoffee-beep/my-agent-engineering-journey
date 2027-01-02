@@ -23,6 +23,6 @@ while rounds < 5:
     messages=messages
 )
     reply = response.choices[0].message.content
-    print(f"AI：{reply}")
+    print(f"AI:{reply}")
     messages.append({"role": "assistant", "content": reply})
     rounds += 1
